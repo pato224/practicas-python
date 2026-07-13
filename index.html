@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Express | Tu negocio online en 10 días</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; color: #333; }
+        .hero { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); color: white; padding: 100px 0; }
+        .btn-primary { background-color: #3b82f6; border: none; padding: 12px 30px; font-weight: bold; }
+        .card-feature { border: none; border-radius: 15px; transition: 0.3s; }
+        .card-feature:hover { transform: translateY(-10px); box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .price-tag { font-size: 3rem; font-weight: bold; color: #1e293b; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Simon<span>Web</span></a>
+            <a href="#contacto" class="btn btn-outline-primary btn-sm">Consultar ahora</a>
+        </div>
+    </nav>
+
+    <header class="hero text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">Tu negocio merece una web que <span class="text-info">venda de verdad</span>.</h1>
+            <p class="lead mb-5">Llevo tu negocio al mundo digital con una Landing Page de alto impacto en menos de 10 días.</p>
+            <a href="#contacto" class="btn btn-primary btn-lg">Quiero mi Landing Express</a>
+        </div>
+    </header>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-4 mb-4">
+                    <div class="card card-feature p-4 h-100">
+                        <h3>Diseño Mobile-First</h3>
+                        <p>Tu web se verá perfecta en celulares, donde están tus clientes.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card card-feature p-4 h-100">
+                        <h3>Velocidad de Carga</h3>
+                        <p>No más esperas. Tu página cargará en segundos para no perder ventas.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card card-feature p-4 h-100">
+                        <h3>Botón de WhatsApp</h3>
+                        <p>Tus clientes te contactarán con un solo clic, directo a tu bolsillo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container text-center">
+            <h2 class="mb-5 fw-bold">Un solo pago, resultados para siempre.</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6 border p-5 rounded-4 shadow-sm bg-white">
+                    <p class="text-uppercase text-muted">Plan único: Landing Express</p>
+                    <div class="price-tag">U$D 250</div>
+                    <ul class="list-unstyled my-4 text-start mx-auto" style="max-width: 300px;">
+                        <li>✅ Estructura de ventas</li>
+                        <li>✅ Hosting incluido (1er año)</li>
+                        <li>✅ Formulario de contacto</li>
+                        <li>✅ Optimización SEO</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-dark w-100 py-3">Comenzar mi proyecto</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-md-6">
+                    <h2 class="fw-bold mb-4">¿Hablamos de tu próximo paso?</h2>
+                    <p>Completá tus datos y te contacto en menos de 24hs para una asesoría gratuita.</p>
+                    <form action="POST" class="mt-4 text-start">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Nombre completo">
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Email">
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="4" placeholder="Contame un poco de tu negocio"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 py-3">Enviar consulta</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 text-center text-muted">
+        <small>&copy; 2026 SimonWeb - Desarrollo Profesional en Argentina.</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
